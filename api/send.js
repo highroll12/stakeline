@@ -50,10 +50,13 @@ module.exports = async (req, res) => {
     await transport.sendMail({
       from,
       to: email,
-      subject: 'We have received your enquiry',
-      text: 'Hello,\n\nThank you for contacting STAKELINE. We have received your enquiry and will get back to you.\n\n' +
-            'Please do not send identity documents or sensitive financial information by email.\n\n' +
-            'Kind regards,\nSTAKELINE'
+      subject: 'Thank You for Your Inquiry!',
+      text: 'Hello,\n\n' +
+            'Thank you for reaching out to STAKELINE! We appreciate your inquiry and are committed to providing you with the best possible service.\n\n' +
+            'Please allow us time to review your request, and we will get back to you shortly.\n\n' +
+            'To ensure your privacy and security, please do not send any identity documents or sensitive financial information via email.\n\n' +
+            'We look forward to connecting with you soon!\n\n' +
+            'Best regards,\nThe STAKELINE Team'
     });
   } catch (err) {
     console.error(err);
